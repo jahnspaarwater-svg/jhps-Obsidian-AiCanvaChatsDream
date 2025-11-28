@@ -1,9 +1,0 @@
-{
-	"id": "chat-stream",
-	"name": "Chat Stream",
-	"version": "1.0.0",
-	"minAppVersion": "1.4.0",
-	"description": "Create branching GPT chats using canvas notes.",
-	"author": "jhps",
-	"isDesktopOnly": true
-}
